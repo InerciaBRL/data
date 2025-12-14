@@ -1,0 +1,4 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://lut.im/r2wU9uyHvS/L8At8iKsPCP7tRGt.png" group-title="CANAIS ABERTOS",REDETV RN 
+http://evp.mm.uol.com.br:1935/redetv1/redetv1/live.m3u8
